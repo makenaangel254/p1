@@ -13,7 +13,7 @@
 
 <style>
   footer {
-    background: #111827;
+    background: #3d78f9;
     color: #cbd5e1;
     padding: 2rem;
   }
@@ -35,7 +35,7 @@
   }
 
   .links a:hover {
-    color: #38bdf8;
+    color: #f84f0d;
   }
 
   p {

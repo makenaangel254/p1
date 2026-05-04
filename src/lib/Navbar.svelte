@@ -15,10 +15,11 @@
     justify-content: space-between;
     align-items: center;
     padding: 1rem 2rem;
-    background: #111827;
+    background: #275ed7;
     position: sticky;
     top: 0;
   }
+  
 
   .logo {
     font-weight: bold;
@@ -32,6 +33,6 @@
   }
 
   .links a:hover {
-    color: #38bdf8;
+    color: #e9350c;
   }
 </style>

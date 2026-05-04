@@ -3,15 +3,19 @@
 
 	let { children } = $props();
 
-  import "../app.css";
-
-  import Navbar from '$lib/Navbar.svelte';
-
-
+	import "../app.css";
+	import Navbar from '$lib/Navbar.svelte';
+	import Footer from '$lib/Footer.svelte';
 </script>
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
 </svelte:head>
 
-{@render children()}
+<Navbar />
+
+<main>
+	{@render children()}
+</main>
+
+<Footer />

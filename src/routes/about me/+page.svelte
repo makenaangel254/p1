@@ -1,6 +1,4 @@
 <script>
-  import Navbar from '$lib/Navbar.svelte';
-
   let name = "Angel Makena";
 </script>
 
@@ -8,7 +6,6 @@
   <title>About - {name}</title>
 </svelte:head>
 
-<Navbar />
 
 <section class="about">
   <div class="container">

@@ -1,5 +1,4 @@
 <script>
-  import Navbar from '$lib/Navbar.svelte';
    let role = "Web developer";
 </script>
 
@@ -11,7 +10,6 @@
   />
 </svelte:head>
 
-<Navbar />
 
 <section class="Hero">
   <h1>Angel Makena</h1>

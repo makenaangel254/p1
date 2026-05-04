@@ -1,16 +1,7 @@
-<script>
-  import Navbar from '$lib/Navbar.svelte';
-</script>
-
 <svelte:head>
-  <title>Angel's portfolio</title>
-  <meta
-    name="description"
-    content="Angel's portfolio"
-  />
+  <title>services - Angel Makena </title>
 </svelte:head>
 
-<Navbar />
 
 <section class="services">
   <div>
